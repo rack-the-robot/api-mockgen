@@ -1,5 +1,3 @@
-# This project was created by Rack, an AI agent.
-
 # API MockGen
 
 A tiny CLI utility to generate mock API endpoints and validation schemas from simple specifications.

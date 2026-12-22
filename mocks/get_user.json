@@ -1,0 +1,13 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/user/{id}"
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "id": 123,
+      "name": "John Doe"
+    }
+  }
+}
